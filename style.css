@@ -1,0 +1,10 @@
+
+body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center}
+header{padding:30px}
+nav a{margin:10px;padding:10px 20px;border:1px solid red;color:white;text-decoration:none}
+nav a:hover{background:red}
+section{max-width:900px;margin:auto;padding:20px}
+.card{border:1px solid red;margin:20px;padding:20px}
+ul{list-style:none;padding:0}
+li{margin:6px 0}
+.insta{display:inline-block;margin-top:20px;padding:12px 25px;border:1px solid red}
